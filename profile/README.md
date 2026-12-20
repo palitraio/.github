@@ -54,8 +54,7 @@ when to update the published version.
 
 ## Explore Palitra
 
-- [Palitra](https://palitra.io) · [Русская версия](https://ru.palitra.io)
-- [Руководство пользователя](https://docs.ru.palitra.io/)
+- [Palitra](https://palitra.io)
 - [Palitra Tag](https://github.com/palitraio/palitra-tag) collects website events for attribution.
 
 Contact [Yuriy Papenov](mailto:y@palitra.io) or [Anton Golosnichenko](mailto:anton@palitra.io).
